@@ -1,11 +1,11 @@
 {
-  "assessment_id": "eval_1794326539",
-  "generated_at": "2026-11-10T21:02:19.848768",
+  "assessment_id": "eval_1794326696",
+  "generated_at": "2026-11-10T21:04:56.588913",
   "overall_health": "OPTIMAL",
   "total_deficiencies_found": 0,
   "findings": [],
   "metrics": {
-    "evaluation_duration_ms": 0.43,
+    "evaluation_duration_ms": 0.26,
     "active_proposals_count": 0,
     "completed_upgrades_count": 20
   }

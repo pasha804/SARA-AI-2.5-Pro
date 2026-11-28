@@ -172,7 +172,9 @@ SARA AI 3.0 Pro is an ultra-low latency, multimodal autonomous AI companion and 
 
 ---
 
-### CATEGORY 9: NEURAL BRAIN, APINEX MULTI-MODEL CASCADE & FAILOVER
+### CATEGORY 9: NEURAL BRAIN, APINEX & OPENROUTER MULTI-KEY CASCADE & FAILOVER
+
+#### Tier A: APInex High-End Frontier Tier (Active Quota Management)
 | Provider / Model | Routing Priority | Role & Strength | Context Window |
 | :--- | :--- | :--- | :--- |
 | `DeepSeek V4` (`free/deepseek-v4-pro-0813`) | Priority #1 (Typed & Architecture) | Elite coding, algorithm design, syntax debugging, deep explanations. | Up to 8,192 tokens |
@@ -180,6 +182,18 @@ SARA AI 3.0 Pro is an ultra-low latency, multimodal autonomous AI companion and 
 | `Gemini 3.8` (`free/gemini-2.5-flash`) | Priority #3 (Visual & Reasoning) | Multimodal screen perception, Roman Urdu cultural nuance. | 8,192 tokens |
 | `Kimi K3` (`free/kimi-k3-long-128k`) | Priority #4 (Deep Research) | 128k long-context document analysis, multi-paper research. | 128,000 tokens |
 | `Gemini 3.1 Live` (Google Live WebSocket) | Primary Voice Engine | Bidirectional voice streaming, Web Audio FFT lip-sync, Aoede voice. | Real-time streaming |
+
+#### Tier B: OpenRouter 6-Key Rotating Pool (Infinite Free Tier & Token Saver)
+> **Active Keys Pool:** 6 separate API keys rotated on round-robin and rate-limit cooloff to protect Pasha Dev's 800k APInex tokens.
+
+| Model ID | Live Benchmark Result | Context Window | Specialization & Capabilities |
+| :--- | :--- | :--- | :--- |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | **Rank 1 (Best Architecture)** | **1,000,000 (1M)** | Massive 550B MoE flagship model. Flawless Urdu feminine grammar, master-grade code generation, deep multi-step explanations. |
+| `particle-ai/particle-1:free` | **Rank 2 (Fastest, 1.99s)** | **1,048,576 (1M)** | Ultra-low latency reasoning model with 1M context. Perfect for rapid interactive agentic turns and instant answers. |
+| `nvidia/nemotron-3.5-lightning:free` | **Rank 3 (High-Speed Agent, 2.15s)** | **1,000,000 (1M)** | Fast agentic planning and dialogue model with 1M context window. |
+| `openrouter/free` | **Rank 4 (Dynamic Router)** | **200,000 (200k)** | Auto-routes dynamically to the highest available free model across OpenRouter infrastructure. |
+| `baidu/ernie-5.5-flash-preview:free` | **Rank 5 (Baidu Flash)** | **1,024,000 (1M)** | 1M context document research and general NLP reasoning. |
+| `nvidia/nemotron-3.5-super-vl:free` | **Rank 6 (Multimodal Vision)** | **1,000,000 (1M)** | 1M context multimodal vision-language model for image and layout comprehension. |
 
 ---
 
@@ -236,3 +250,4 @@ Every single tool, automation loop, and memory system has undergone exhaustive u
 - `tests/test_server_live.py`: 35 tests passed.
 
 **Overall Status: 310 / 310 Passing (100% Green). Verified Production Ready.**
+

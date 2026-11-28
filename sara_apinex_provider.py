@@ -270,6 +270,23 @@ class APInexProvider:
                 failover_occurred = True
                 continue
 
+        # Automatic Failover to OpenRouter 6-Key Pool (Infinite Free Tier / Token Saver)
+        try:
+            from sara_openrouter_provider import openrouter_provider
+            if openrouter_provider.is_configured():
+                fallback_res = openrouter_provider.generate_chat(
+                    prompt_or_messages,
+                    task_type=task_type,
+                    temperature=temperature,
+                    max_tokens=resolved_max_tokens,
+                    timeout=timeout
+                )
+                if fallback_res.get("success"):
+                    fallback_res["failover_from_apinex"] = True
+                    return fallback_res
+        except Exception as or_err:
+            last_error = f"{last_error}; OpenRouter fallback error: {or_err}"
+
         return {
             "success": False,
             "provider": "apinex",
